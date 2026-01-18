@@ -17,8 +17,8 @@ A **modern, responsive, high-performance flight search frontend** built with **V
 You can check the **[Live Demo](https://evanigwilo.github.io/flight-search)**.
 
 <p align="middle">
-  <img src="/capture/desktop.jpg" width="63%" height='512px' />
-  <img src="/capture/mobile.jpg" width="33%"  height='512px' />
+  <img src="/capture/desktop.jpg" width="63%" height='1024px' />
+  <img src="/capture/mobile.jpg" width="33%"  height='1024px' />
 </p>
 
 
